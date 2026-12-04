@@ -1,0 +1,12 @@
+task,method,energy_distance,fraction_up_branch,pearson_r_vs_true_fate,mean_abs_error
+predict missing t=2,copy t=1,1.3263,0.006,,
+predict missing t=2,pool t=1 and t=3,0.4507,0.172,,
+predict missing t=2,"random pairs, midpoint",0.0071,0.178,,
+predict missing t=2,OT midpoint (eps=0.01),0.0147,0.244,,
+predict missing t=2,OT midpoint (eps=0.05),0.0087,0.236,,
+predict missing t=2,OT midpoint (eps=0.5),0.0078,0.19,,
+predict missing t=2,truth,0.0,0.086,,
+fate probability of t=1 cells,no matching (independent coupling),,,,0.174
+fate probability of t=1 cells,chained OT (eps=0.01),,,0.905,0.196
+fate probability of t=1 cells,chained OT (eps=0.05),,,0.953,0.063
+fate probability of t=1 cells,chained OT (eps=0.5),,,0.952,0.164
